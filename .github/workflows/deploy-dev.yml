@@ -1,0 +1,11 @@
+name: Pull Request Test
+
+on:
+  pull_request:
+
+jobs:
+  say-hello-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print message
+        run: echo "Hello from pull_request targeting ${{ github.base_ref }}"

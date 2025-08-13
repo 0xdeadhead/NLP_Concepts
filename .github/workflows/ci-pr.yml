@@ -1,0 +1,11 @@
+name: Manual Trigger Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print message
+        run: echo "Hello from workflow_dispatch in branch ${{ github.ref_name }}"
